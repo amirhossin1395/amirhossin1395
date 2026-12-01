@@ -376,7 +376,6 @@ A multilingual translation project designed to make text translation easier.
 |---:|---|---|
 | 01 | **AHMDev** | ⭐ پروژه شاخص توسعه‌دهنده |
 | 02 | **-Voice-Cloner-Ultimate-** | پروژه صدا / هوش مصنوعی |
-| 03 | **Ahm-Desktop-Os** | ایده سیستم‌عامل دسکتاپ |
 | 04 | **ahm-space.js** | فضا / JavaScript |
 | 05 | **AHM_Local_Messenger** | ارتباط در شبکه محلی |
 | 06 | **AHM_QR_Code_Generator** | ابزار QR Code |
@@ -392,7 +391,6 @@ A multilingual translation project designed to make text translation easier.
 | 16 | **pocketpal-ai** | هوش مصنوعی / نرم‌افزار متن‌باز |
 | 17 | **Programming-joke-by-ahm** | برنامه‌نویسی / سرگرمی |
 | 18 | **SuperTranslator-** | ترجمه |
-| 19 | **test-quickdraw** | پروژه آزمایشی |
 | 20 | **WoE** | بازی / سرگرمی |
 
 ### 🔗 مشاهده همه مخازن عمومی
