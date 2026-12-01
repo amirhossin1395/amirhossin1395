@@ -178,9 +178,13 @@ A multilingual translation project designed to make text translation easier.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amirhossin1395&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
+<img src="https://github-stats-extended.vercel.app/api?username=amirhossin1395&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&rank_icon=github&custom_title=GitHub%20Statistics" alt="GitHub Statistics" width="49%">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirhossin1395&layout=compact&theme=transparent&hide_border=true)
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=amirhossin1395&layout=compact&langs_count=10&hide_border=true&theme=transparent&custom_title=Top%20Languages" alt="Top Languages" width="49%">
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com/?user=amirhossin1395&hide_border=true&theme=transparent" alt="GitHub Contribution Streak" width="70%">
 
 </div>
 
