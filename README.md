@@ -399,47 +399,33 @@ A multilingual translation project designed to make text translation easier.
 
 ## 📊 آمار حرفه‌ای گیت‌هاب
 
-<div dir="rtl">
+<div dir="rtl" align="center">
 
-### ╔══════════════════════════════════════╗
-### ║  📈 داشبورد عملکرد و فعالیت گیت‌هاب  ║
-### ╚══════════════════════════════════════╝
+### ╔══════════════════════════════════════════════╗
+### ║ 📊 داشبورد عملکرد حرفه‌ای گیت‌هاب ║
+### ╚══════════════════════════════════════════════╝
 
-<p align="center">
+<br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=amirhossin1395&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&locale=fa&rank_icon=github&custom_title=%D8%A2%D9%85%D8%A7%D8%B1%20%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C%20%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8" alt="آمار حرفه‌ای گیت‌هاب" width="49%"/>
+<img src="https://github-stats-extended.vercel.app/api?username=amirhossin1395&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&locale=fa&rank_icon=github&custom_title=%D8%A2%D9%85%D8%A7%D8%B1%20%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C%20%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8" alt="آمار حرفه‌ای گیت‌هاب" width="49%">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirhossin1395&layout=compact&langs_count=10&hide_border=true&theme=transparent&locale=fa&custom_title=%D9%85%D9%87%D8%A7%D8%B1%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%A8%D8%B1%D8%AA%D8%B1%20%D8%AF%D8%B1%20%D8%B2%D8%A8%D8%A7%D9%86%E2%80%8C%D9%87%D8%A7" alt="زبان‌های برنامه‌نویسی برتر" width="49%"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=amirhossin1395&layout=compact&langs_count=10&hide_border=true&theme=transparent&locale=fa&custom_title=%D8%B2%D8%A8%D8%A7%D9%86%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%A8%D8%B1%D8%AA%D8%B1" alt="زبان‌های برنامه‌نویسی برتر" width="49%">
 
-</p>
+<br><br>
 
-<p align="center">
+<img src="https://streak-stats.demolab.com/?user=amirhossin1395&hide_border=true&theme=transparent&locale=fa" alt="روند فعالیت گیت‌هاب" width="70%">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=amirhossin1395&hide_border=true&theme=transparent&locale=fa" alt="روند فعالیت گیت‌هاب" width="70%"/>
+<br><br>
 
-</p>
+<img src="https://github-stats-extended.vercel.app/api?username=amirhossin1395&show_icons=true&hide_border=true&theme=transparent&custom_title=%D8%B4%D8%A7%D8%AE%D8%B5%E2%80%8C%D9%87%D8%A7%DB%8C%20%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA" alt="شاخص‌های فعالیت" width="49%">
 
-<p align="center">
+<br>
 
-<img src="https://github-profile-trophy.vercel.app/?username=amirhossin1395&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="افتخارات گیت‌هاب" width="100%"/>
+**⭐ ستاره‌ها**　**💻 مشارکت‌ها**　**🔥 استمرار فعالیت**　**📦 مخازن عمومی**　**👥 دنبال‌کنندگان**
 
-</p>
+<br>
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amirhossin1395&bg_color=00000000&color=0ea5e9&line=7c3aed&point=0ea5e9&area=true&hide_border=true&custom_title=%D9%86%D9%85%D9%88%D8%AF%D8%A7%D8%B1%20%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA%20%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8" alt="نمودار فعالیت گیت‌هاب" width="100%"/>
-
-</p>
-
-### 🧭 شاخص‌های اصلی
-
-<div align="center">
-
-**⭐ پروژه‌های عمومی** • **💻 مشارکت‌های کدنویسی** • **🔥 استمرار فعالیت** • **🏆 دستاوردها** • **🧩 زبان‌های برنامه‌نویسی**
-
-</div>
-
-> **این بخش کاملاً پویاست:** آمار، زبان‌ها، روند فعالیت و دستاوردها مستقیماً از فعالیت گیت‌هاب دریافت می‌شوند و با رشد پروفایل به‌روزرسانی خواهند شد.
+> **آمار این داشبورد زنده است و با فعالیت واقعی پروفایل GitHub به‌روزرسانی می‌شود.**
 
 </div>
 
@@ -472,15 +458,40 @@ A multilingual translation project designed to make text translation easier.
 
 ## 📫 ارتباط با من
 
-<div align="center">
+<div dir="rtl" align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-amirhossin1395-181717?style=for-the-badge&logo=github)](https://github.com/amirhossin1395)
+<table>
+<tr>
+<td align="center">
 
-[![وب‌سایت شخصی](https://img.shields.io/badge/وب‌سایت%20شخصی-مشاهده-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hajimoradkhani95.onrender.com)
+<a href="https://github.com/amirhossin1395">
+<img src="https://img.shields.io/badge/%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8-%D8%A7%D9%85%DB%8C%D8%B1%D8%AD%D8%B3%DB%8C%D9%86-181717?style=for-the-badge&logo=github&logoColor=white" alt="گیت‌هاب امیرحسین">
+</a>
 
-[![ایتا](https://img.shields.io/badge/ایتا-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-7c3aed?style=for-the-badge)](https://eitaa.com/Thedigitalworld)
+</td>
+<td align="center">
 
-[![ایمیل](https://img.shields.io/badge/ایمیل-تماس-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amirhosseinhajimoradkhani@gmail.com)
+<a href="https://hajimoradkhani95.onrender.com">
+<img src="https://img.shields.io/badge/%D9%88%D8%A8%E2%80%8C%D8%B3%D8%A7%DB%8C%D8%AA%20%D8%B4%D8%AE%D8%B5%DB%8C-%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D9%87-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white" alt="وب‌سایت شخصی">
+</a>
+
+</td>
+<td align="center">
+
+<a href="https://eitaa.com/Thedigitalworld">
+<img src="https://img.shields.io/badge/%D8%A7%DB%8C%D8%AA%D8%A7-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-7c3aed?style=for-the-badge" alt="ایتا دنیای دیجیتال">
+</a>
+
+</td>
+<td align="center">
+
+<a href="mailto:amirhosseinhajimoradkhani@gmail.com">
+<img src="https://img.shields.io/badge/%D8%A7%DB%8C%D9%85%DB%8C%D9%84-%D8%AA%D9%85%D8%A7%D8%B3-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="ایمیل">
+</a>
+
+</td>
+</tr>
+</table>
 
 </div>
 
