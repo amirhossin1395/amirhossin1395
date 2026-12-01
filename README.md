@@ -397,13 +397,49 @@ A multilingual translation project designed to make text translation easier.
 
 ---
 
-## 📊 آمار GitHub
+## 📊 آمار حرفه‌ای گیت‌هاب
+
+<div dir="rtl">
+
+### ╔══════════════════════════════════════╗
+### ║  📈 داشبورد عملکرد و فعالیت گیت‌هاب  ║
+### ╚══════════════════════════════════════╝
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=amirhossin1395&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent&locale=fa&rank_icon=github&custom_title=%D8%A2%D9%85%D8%A7%D8%B1%20%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C%20%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8" alt="آمار حرفه‌ای گیت‌هاب" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirhossin1395&layout=compact&langs_count=10&hide_border=true&theme=transparent&locale=fa&custom_title=%D9%85%D9%87%D8%A7%D8%B1%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%A8%D8%B1%D8%AA%D8%B1%20%D8%AF%D8%B1%20%D8%B2%D8%A8%D8%A7%D9%86%E2%80%8C%D9%87%D8%A7" alt="زبان‌های برنامه‌نویسی برتر" width="49%"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=amirhossin1395&hide_border=true&theme=transparent&locale=fa" alt="روند فعالیت گیت‌هاب" width="70%"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=amirhossin1395&theme=flat&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="افتخارات گیت‌هاب" width="100%"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=amirhossin1395&bg_color=00000000&color=0ea5e9&line=7c3aed&point=0ea5e9&area=true&hide_border=true&custom_title=%D9%86%D9%85%D9%88%D8%AF%D8%A7%D8%B1%20%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA%20%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8" alt="نمودار فعالیت گیت‌هاب" width="100%"/>
+
+</p>
+
+### 🧭 شاخص‌های اصلی
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amirhossin1395&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
+**⭐ پروژه‌های عمومی** • **💻 مشارکت‌های کدنویسی** • **🔥 استمرار فعالیت** • **🏆 دستاوردها** • **🧩 زبان‌های برنامه‌نویسی**
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirhossin1395&layout=compact&theme=transparent&hide_border=true)
+</div>
+
+> **این بخش کاملاً پویاست:** آمار، زبان‌ها، روند فعالیت و دستاوردها مستقیماً از فعالیت گیت‌هاب دریافت می‌شوند و با رشد پروفایل به‌روزرسانی خواهند شد.
 
 </div>
 
