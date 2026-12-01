@@ -1,3 +1,5 @@
+<!-- PROFILE README — Amirhossein Haji Moradkhani -->
+
 <div align="center">
 
 # 🚀 Amirhossein Haji Moradkhani
@@ -18,21 +20,22 @@
 
 ## 👋 About Me
 
-Hi! I'm **Amirhossein Haji Moradkhani**, a Python-focused developer and project builder from Iran 🇮🇷.
+Hi! I'm **Amirhossein Haji Moradkhani**, a developer and software project builder focused on **Python, web development, bots, AI, APIs and creative technology**.
 
-I enjoy turning ideas into real projects — from **web applications and automation tools** to **messenger bots, AI experiments, games and developer utilities**.
+I enjoy turning ideas into real, usable projects — from **web applications and developer tools** to **messenger bots, AI experiments, automation, games and interactive experiences**.
 
-I'm especially interested in **Python, AI, APIs, web development, ethical security, gaming and space technology**. 🌌
+My goal is simple: **learn deeply, build continuously, experiment boldly, and turn ideas into working software.** 🚀
 
 ### ⚡ What I Do
 
-- 🐍 Build projects with **Python**
-- 🤖 Develop **messenger bots and automation**
-- 🌐 Create responsive **web applications**
-- 🧠 Explore **AI integration and machine learning**
-- 🔌 Work with **APIs and real-time systems**
-- 🎮 Build gaming-related tools and projects
-- 🛡️ Learn and experiment with **ethical cybersecurity**
+- 🐍 Build software with **Python**
+- 🌐 Develop responsive **web applications**
+- 🤖 Build **messenger bots and automation**
+- 🧠 Explore **Artificial Intelligence & Machine Learning**
+- 🔌 Work with **APIs, integrations and real-time systems**
+- 🎮 Create **gaming-related projects and tools**
+- 🛡️ Explore **ethical cybersecurity and security concepts**
+- 🌌 Experiment with **space, science and interactive technology**
 
 ---
 
@@ -54,84 +57,122 @@ I'm especially interested in **Python, AI, APIs, web development, ethical securi
 
 ---
 
+## ⭐ Featured Project — AHMDev
+
+### 🧩 AHMDev
+
+**AHMDev** is one of my highlighted public projects and represents my focus on building practical developer-oriented software and experimenting with modern programming concepts.
+
+🔗 **Repository:** https://github.com/amirhossin1395/AHMDev
+
+---
+
 ## 🤖 Messenger Bots
 
 ### 🔵 Bale Bots
 
 | Project | Description | Technology |
 |---|---|---|
-| 🤖 **AHM Roblox Codes** | Database bot for Roblox codes with search and notification features | Python • Bale API |
-| 🎮 **AHM Gamer Dict** | Gaming terminology dictionary with 300+ terms and interactive features | Python • Bale API |
-| 🌤️ **AHM Weather** | Weather bot supporting cities and Persian/English usage | Python • Bale API |
+| 🤖 **AHM Roblox Codes** | Roblox codes database and bot project | Python • Bale API |
+| 🎮 **AHM Gamer Dict** | Gaming terminology dictionary with 300+ terms | Python • Bale API |
+| 🌤️ **AHM Weather** | Weather bot for city-based weather information | Python • Bale API |
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🧩 AHMDev
+Developer-focused public project and one of my highlighted repositories.
+
+**Tech:** Development Tools • Programming  
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AHMDev)
+
 ### 🕵️ Fozool Sanj
-A fun web application that gives users a humorous **curiosity percentage** with a galaxy-inspired interface.
+A fun web application built around a humorous **curiosity percentage** concept with a galaxy-inspired interface.
 
 **Tech:** HTML • CSS • JavaScript  
 [![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/Fozool-Sanj)
 
-### 🎮 WOE — World of Entertainment
-A multiplayer entertainment platform featuring games such as **XO, Rock-Paper-Scissors, Snake & Ladder, UNO, Truth or Dare**, plus personality tests.
+### 🎮 WoE — World of Entertainment
+A multiplayer entertainment platform featuring games and interactive experiences.
 
 **Tech:** Python • Flask • Socket.IO • JavaScript  
-[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/WOE)
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/WoE)
 
 ### 🧮 Galaxy Calculator
-A professional online calculator with **scientific mode, unit conversion, multiple languages and smart history**.
+A professional online calculator project with scientific calculations and utility features.
 
 **Tech:** HTML • CSS • JavaScript  
 [![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/Galaxy_Calculator)
 
 ### 💬 AHM Local Messenger
-A local-network messenger designed for communication without requiring the public internet, with chat and real-time communication features.
+A local-network communication project designed for messaging without depending on the public internet.
 
 **Tech:** Python • WebRTC  
 [![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AHM_Local_Messenger)
 
 ### 📦 AHM QR Code Generator
-A web tool for creating customized QR codes with logos and personalized designs.
+A customizable QR-code generation project.
 
 **Tech:** HTML • CSS • JavaScript  
 [![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AHM_QR_Code_Generator)
 
 ### 🌌 ahm-space.js
-A JavaScript project inspired by space and interactive visual experiences.
+A space-themed JavaScript project focused on interactive visual experiences.
 
 **Tech:** JavaScript • HTML • CSS  
-[![View Repository](https://img.shields.io/badge/View Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/ahm-space.js)
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/ahm-space.js)
 
 ### 🪐 AstroPersona
-A multilingual web application for personality analysis based on astronomical data.
+A multilingual web project combining personality-oriented experiences with astronomical concepts.
 
 **Tech:** JavaScript • HTML • CSS • AI  
-[![View Repository](https://img.shields.io/badge/View Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AstroPersona)
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AstroPersona)
 
 ### 🧠 AILFR-AHM
-An AI project based on PyTorch for line-following robotics and intelligent navigation experiments.
+An AI and robotics-oriented project using PyTorch for intelligent navigation experiments.
 
 **Tech:** Python • PyTorch • AI  
-[![View Repository](https://img.shields.io/badge/View Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AILFR-AHM)
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AILFR-AHM)
 
 ### 🌐 Super Translator
-A multilingual translation project designed to make text and website translation easier.
+A multilingual translation project designed to make text translation easier.
 
-**Tech:** Python • Web • Translation APIs  
-[![View Repository](https://img.shields.io/badge/View Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/SuperTranslator-)
+**Tech:** Python • Translation APIs • Web  
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/SuperTranslator-)
 
 ---
 
-## 🧩 Other Projects
+## 📚 All Public Repositories
 
-- 🐛 **BugProfile** — profile customization project for Rubika
-- 💻 **Programming Joke by AHM** — programming jokes and experiments
-- 💬 **AHM Local Messenger** — local communication platform
-- 🔢 **Galaxy Calculator** — scientific calculator and unit converter
-- 📱 **AHM QR Code Generator** — customizable QR creation
-- 🌌 **ahm-space.js** — space-themed JavaScript project
+> Only public repositories are listed below. Private repositories are intentionally excluded.
+
+| # | Repository | Focus |
+|---:|---|---|
+| 01 | **AHMDev** | ⭐ Featured developer project |
+| 02 | **-Voice-Cloner-Ultimate-** | Voice / AI project |
+| 03 | **Ahm-Desktop-Os** | Desktop OS concept |
+| 04 | **ahm-space.js** | Space / JavaScript |
+| 05 | **AHM_Local_Messenger** | Local communication |
+| 06 | **AHM_QR_Code_Generator** | QR code tools |
+| 07 | **AILFR-AHM** | AI / Robotics |
+| 08 | **amirhossin1395** | GitHub profile README |
+| 09 | **AstroPersona** | Astronomy / AI / Web |
+| 10 | **BugProfile** | Profile customization |
+| 11 | **DeepSeek-V3** | AI / DeepSeek project |
+| 12 | **Fozool-Sanj** | Web / Entertainment |
+| 13 | **Galaxy_Calculator** | Calculator / Web |
+| 14 | **HackSim_AHM** | Cybersecurity simulation |
+| 15 | **ahm_customization_plugin** | Customization plugin |
+| 16 | **pocketpal-ai** | AI / Open-source software |
+| 17 | **Programming-joke-by-ahm** | Programming / Fun |
+| 18 | **SuperTranslator-** | Translation |
+| 19 | **test-quickdraw** | Experimental project |
+| 20 | **WoE** | Games / Entertainment |
+
+### 🔗 Browse All Public Repositories
+
+**GitHub:** https://github.com/amirhossin1395?tab=repositories
 
 ---
 
@@ -164,10 +205,11 @@ A multilingual translation project designed to make text and website translation
 🌌 Space & Astronomy  
 🤖 Artificial Intelligence  
 🐍 Python Development  
-🎮 Minecraft & Gaming  
+🎮 Gaming & Game Development  
 🛡️ Ethical Cybersecurity  
 🌐 Web Development  
-⚙️ Automation & APIs
+⚙️ Automation & APIs  
+🧪 Technology Experiments
 
 ---
 
@@ -175,9 +217,11 @@ A multilingual translation project designed to make text and website translation
 
 <div align="center">
 
+[![GitHub](https://img.shields.io/badge/GitHub-amirhossin1395-181717?style=for-the-badge&logo=github)](https://github.com/amirhossin1395)
+
 [![Personal Website](https://img.shields.io/badge/Personal%20Website-Visit-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hajimoradkhani95.onrender.com)
 
-[![Eitaa](https://img.shields.io/badge/Eitaa-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-7c3aed?style=for-the-badge)](https://eitaa.com/Thedigitalworld)
+[![Eitaa](https://img.shields.io/badge/Eitaa-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C%20%D8%AF%D9%%8A%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-7c3aed?style=for-the-badge)](https://eitaa.com/Thedigitalworld)
 
 [![Email](https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amirhosseinhajimoradkhani@gmail.com)
 
@@ -201,62 +245,219 @@ A multilingual translation project designed to make text and website translation
 
 ## 👋 درباره من
 
-سلام! من **امیرحسین حاجی مرادخانی** هستم؛ برنامه‌نویس و سازنده پروژه‌های نرم‌افزاری با تمرکز ویژه روی **Python**.
+سلام! من **امیرحسین حاجی مرادخانی** هستم؛ توسعه‌دهنده و سازنده پروژه‌های نرم‌افزاری با تمرکز بر **Python، توسعه وب، ربات‌ها، هوش مصنوعی، APIها و فناوری‌های خلاقانه**.
 
-به ساخت پروژه‌های واقعی علاقه دارم؛ از **وب‌سایت و ابزارهای کاربردی** گرفته تا **ربات‌های پیام‌رسان، پروژه‌های هوش مصنوعی، اتوماسیون و پروژه‌های مرتبط با بازی**.
+من از تبدیل ایده‌ها به پروژه‌های واقعی و قابل استفاده لذت می‌برم؛ از **وب‌اپلیکیشن‌ها و ابزارهای توسعه‌دهندگان** گرفته تا **ربات‌های پیام‌رسان، آزمایش‌های هوش مصنوعی، اتوماسیون، بازی‌ها و تجربه‌های تعاملی**.
 
-### ⚡ زمینه‌های فعالیت
+هدف من ساده است: **عمیق یاد بگیرم، پیوسته بسازم، جسورانه آزمایش کنم و ایده‌ها را به نرم‌افزار واقعی تبدیل کنم.** 🚀
 
-- 🐍 برنامه‌نویسی Python
-- 🤖 ساخت ربات و اتوماسیون
-- 🌐 طراحی و توسعه وب
-- 🧠 هوش مصنوعی و یادگیری ماشین
-- 🔌 کار با APIها
-- 🎮 پروژه‌های مرتبط با گیم
-- 🛡️ امنیت و هک اخلاقی
+### ⚡ چه کارهایی انجام می‌دهم؟
 
-## 🤖 ربات‌های بله
+- 🐍 توسعه نرم‌افزار با **Python**
+- 🌐 ساخت **وب‌اپلیکیشن‌های واکنش‌گرا**
+- 🤖 ساخت **ربات‌های پیام‌رسان و سیستم‌های خودکار**
+- 🧠 تحقیق و آزمایش در **هوش مصنوعی و یادگیری ماشین**
+- 🔌 کار با **APIها، اتصال سرویس‌ها و سیستم‌های بلادرنگ**
+- 🎮 ساخت **پروژه‌ها و ابزارهای مرتبط با بازی**
+- 🛡️ یادگیری **امنیت سایبری و مفاهیم هک اخلاقی**
+- 🌌 آزمایش در حوزه **فضا، علم و فناوری تعاملی**
 
-- **AHM Roblox Codes** — دیتابیس کدهای روبلاکس
-- **AHM Gamer Dict** — دیکشنری اصطلاحات گیمینگ با بیش از ۳۰۰ اصطلاح
-- **AHM Weather** — ربات هواشناسی
+---
 
-## 🚀 پروژه‌های شاخص
-
-- 🕵️ **Fozool Sanj** — وب‌اپ سرگرمی و فضول‌سنج
-- 🎮 **WOE** — پلتفرم بازی و سرگرمی چندنفره
-- 🧮 **Galaxy Calculator** — ماشین‌حساب حرفه‌ای
-- 💬 **AHM Local Messenger** — پیام‌رسان محلی
-- 📦 **AHM QR Code Generator** — ساخت QR Code سفارشی
-- 🌌 **ahm-space.js** — پروژه جاوااسکریپتی با موضوع فضا
-- 🪐 **AstroPersona** — تحلیل شخصیت بر پایه داده‌های نجومی
-- 🧠 **AILFR-AHM** — پروژه هوش مصنوعی با PyTorch
-- 🌐 **Super Translator** — پروژه ترجمه چندزبانه
-
-## 🏆 افتخارات
-
-- 🥇 **SASMO 2025** — Honorable Mention
-- 🤖 گواهی هوش مصنوعی — CodeBot
-- 🐍 گواهی برنامه‌نویسی Python — CodeUp
-- 🎨 گواهی طراحی محصول — Starter
-- 🛡️ گواهی هک و امنیت — Starter
-
-## 🎯 علاقه‌مندی‌ها
-
-🌌 فضا و نجوم • 🤖 هوش مصنوعی • 🐍 پایتون • 🎮 گیم • 🛡️ امنیت اخلاقی • 🌐 وب • ⚙️ اتوماسیون
-
-## 📫 ارتباط
-
-🌐 [وب‌سایت شخصی](https://hajimoradkhani95.onrender.com)  
-📢 [کانال ایتا — دنیای دیجیتال](https://eitaa.com/Thedigitalworld)  
-📧 [ایمیل](mailto:amirhosseinhajimoradkhani@gmail.com)
-
-</div>
+## 🛠️ فناوری‌ها و مهارت‌ها
 
 <div align="center">
 
-### 🚀 Build • Learn • Experiment • Create
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Bale API](https://img.shields.io/badge/Bale%20API-API-2563EB?style=for-the-badge)
 
-**ساخته‌شده با ❤️ برای ساختن ایده‌های واقعی**
+</div>
+
+---
+
+## ⭐ پروژه شاخص — AHMDev
+
+### 🧩 AHMDev
+
+**AHMDev** یکی از پروژه‌های شاخص عمومی من است و نشان‌دهنده تمرکز من بر ساخت نرم‌افزارهای کاربردی برای توسعه‌دهندگان و آزمایش ایده‌های مدرن برنامه‌نویسی است.
+
+🔗 **مخزن:** https://github.com/amirhossin1395/AHMDev
+
+---
+
+## 🤖 ربات‌های پیام‌رسان
+
+### 🔵 ربات‌های بله
+
+| پروژه | توضیح | فناوری |
+|---|---|---|
+| 🤖 **AHM Roblox Codes** | پروژه ربات و پایگاه داده کدهای Roblox | Python • Bale API |
+| 🎮 **AHM Gamer Dict** | دیکشنری اصطلاحات گیمینگ با بیش از ۳۰۰ اصطلاح | Python • Bale API |
+| 🌤️ **AHM Weather** | ربات هواشناسی برای دریافت اطلاعات آب‌وهوا | Python • Bale API |
+
+---
+
+## 🚀 پروژه‌های شاخص
+
+### 🧩 AHMDev
+پروژه عمومی توسعه‌دهنده‌محور و یکی از مخازن شاخص من.
+
+**فناوری:** ابزارهای توسعه • برنامه‌نویسی  
+[![مشاهده مخزن](https://img.shields.io/badge/مشاهده%20مخزن-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AHMDev)
+
+### 🕵️ Fozool Sanj
+یک وب‌اپ سرگرمی بر پایه مفهوم **درصد فضولی** با رابط کاربری الهام‌گرفته از کهکشان.
+
+**فناوری:** HTML • CSS • JavaScript  
+[![مشاهده مخزن](https://img.shields.io/badge/مشاهده%20مخزن-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/Fozool-Sanj)
+
+### 🎮 WoE — World of Entertainment
+یک پلتفرم سرگرمی چندنفره با مجموعه‌ای از بازی‌ها و تجربه‌های تعاملی.
+
+**فناوری:** Python • Flask • Socket.IO • JavaScript  
+[![مشاهده مخزن](https://img.shields.io/badge/مشاهده%20مخزن-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/WoE)
+
+### 🧮 Galaxy Calculator
+یک پروژه ماشین‌حساب آنلاین حرفه‌ای با قابلیت‌های محاسباتی و ابزارهای کاربردی.
+
+**فناوری:** HTML • CSS • JavaScript  
+[![مشاهده مخزن](https://img.shields.io/badge/مشاهده%20مخزن-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/Galaxy_Calculator)
+
+### 💬 AHM Local Messenger
+پروژه ارتباطی در شبکه محلی برای پیام‌رسانی بدون وابستگی به اینترنت عمومی.
+
+**فناوری:** Python • WebRTC  
+[![مشاهده مخزن](https://img.shields.io/badge/مشاهده%20مخزن-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AHM_Local_Messenger)
+
+### 📦 AHM QR Code Generator
+پروژه ساخت QR Code سفارشی.
+
+**فناوری:** HTML • CSS • JavaScript  
+[![مشاهده مخزن](https://img.shields.io/badge/مشاهده%20مخزن-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AHM_QR_Code_Generator)
+
+### 🌌 ahm-space.js
+یک پروژه JavaScript با موضوع فضا و تجربه‌های بصری تعاملی.
+
+**فناوری:** JavaScript • HTML • CSS  
+[![مشاهده مخزن](https://img.shields.io/badge/مشاهده%20مخزن-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/ahm-space.js)
+
+### 🪐 AstroPersona
+یک پروژه وب چندزبانه که مفاهیم تحلیل شخصیت را با داده‌ها و موضوعات نجومی ترکیب می‌کند.
+
+**فناوری:** JavaScript • HTML • CSS • AI  
+[![مشاهده مخزن](https://img.shields.io/badge/مشاهده%20مخزن-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AstroPersona)
+
+### 🧠 AILFR-AHM
+یک پروژه مرتبط با هوش مصنوعی و رباتیک با استفاده از PyTorch برای آزمایش‌های ناوبری هوشمند.
+
+**فناوری:** Python • PyTorch • AI  
+[![مشاهده مخزن](https://img.shields.io/badge/مشاهده%20مخزن-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AILFR-AHM)
+
+### 🌐 Super Translator
+یک پروژه ترجمه چندزبانه برای ساده‌تر کردن ترجمه متن.
+
+**فناوری:** Python • Translation APIs • Web  
+[![مشاهده مخزن](https://img.shields.io/badge/مشاهده%20مخزن-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/SuperTranslator-)
+
+---
+
+## 📚 تمام مخازن عمومی
+
+> فقط مخازن عمومی در فهرست زیر قرار گرفته‌اند و مخازن خصوصی عمداً حذف شده‌اند.
+
+| # | مخزن | حوزه |
+|---:|---|---|
+| 01 | **AHMDev** | ⭐ پروژه شاخص توسعه‌دهنده |
+| 02 | **-Voice-Cloner-Ultimate-** | پروژه صدا / هوش مصنوعی |
+| 03 | **Ahm-Desktop-Os** | ایده سیستم‌عامل دسکتاپ |
+| 04 | **ahm-space.js** | فضا / JavaScript |
+| 05 | **AHM_Local_Messenger** | ارتباط در شبکه محلی |
+| 06 | **AHM_QR_Code_Generator** | ابزار QR Code |
+| 07 | **AILFR-AHM** | هوش مصنوعی / رباتیک |
+| 08 | **amirhossin1395** | README پروفایل GitHub |
+| 09 | **AstroPersona** | نجوم / هوش مصنوعی / وب |
+| 10 | **BugProfile** | شخصی‌سازی پروفایل |
+| 11 | **DeepSeek-V3** | هوش مصنوعی / DeepSeek |
+| 12 | **Fozool-Sanj** | وب / سرگرمی |
+| 13 | **Galaxy_Calculator** | ماشین‌حساب / وب |
+| 14 | **HackSim_AHM** | شبیه‌سازی امنیت سایبری |
+| 15 | **ahm_customization_plugin** | افزونه شخصی‌سازی |
+| 16 | **pocketpal-ai** | هوش مصنوعی / نرم‌افزار متن‌باز |
+| 17 | **Programming-joke-by-ahm** | برنامه‌نویسی / سرگرمی |
+| 18 | **SuperTranslator-** | ترجمه |
+| 19 | **test-quickdraw** | پروژه آزمایشی |
+| 20 | **WoE** | بازی / سرگرمی |
+
+### 🔗 مشاهده همه مخازن عمومی
+
+**GitHub:** https://github.com/amirhossin1395?tab=repositories
+
+---
+
+## 📊 آمار GitHub
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amirhossin1395&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirhossin1395&layout=compact&theme=transparent&hide_border=true)
+
+</div>
+
+---
+
+## 🏆 افتخارات و گواهی‌ها
+
+| افتخار | جزئیات |
+|---|---|
+| 🥇 **SASMO 2025** | Honorable Mention — Singapore & Asian Schools Math Olympiad |
+| 🤖 **گواهی هوش مصنوعی** | CodeBot |
+| 🐍 **گواهی Python** | CodeUp |
+| 🎨 **گواهی طراحی محصول** | Starter |
+| 🛡️ **گواهی هک اخلاقی و امنیت** | Starter |
+
+---
+
+## 🎯 علاقه‌مندی‌ها
+
+🌌 فضا و نجوم  
+🤖 هوش مصنوعی  
+🐍 توسعه با Python  
+🎮 گیم و توسعه بازی  
+🛡️ امنیت سایبری اخلاقی  
+🌐 توسعه وب  
+⚙️ اتوماسیون و APIها  
+🧪 آزمایش‌های فناوری
+
+---
+
+## 📫 ارتباط با من
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-amirhossin1395-181717?style=for-the-badge&logo=github)](https://github.com/amirhossin1395)
+
+[![وب‌سایت شخصی](https://img.shields.io/badge/وب‌سایت%20شخصی-مشاهده-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hajimoradkhani95.onrender.com)
+
+[![ایتا](https://img.shields.io/badge/ایتا-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-7c3aed?style=for-the-badge)](https://eitaa.com/Thedigitalworld)
+
+[![ایمیل](https://img.shields.io/badge/ایمیل-تماس-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amirhosseinhajimoradkhani@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ اگر پروژه‌هایم برایتان مفید بود، خوشحال می‌شوم به آن‌ها Star بدهید!
+
+**ساختن • یادگیری • آزمایش • خلق کردن 🚀**
 
 </div>
