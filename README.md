@@ -151,23 +151,21 @@ A multilingual translation project designed to make text translation easier.
 |---:|---|---|
 | 01 | **AHMDev** | ⭐ Featured developer project |
 | 02 | **-Voice-Cloner-Ultimate-** | Voice / AI project |
-| 03 | **Ahm-Desktop-Os** | Desktop OS concept |
 | 04 | **ahm-space.js** | Space / JavaScript |
 | 05 | **AHM_Local_Messenger** | Local communication |
 | 06 | **AHM_QR_Code_Generator** | QR code tools |
 | 07 | **AILFR-AHM** | AI / Robotics |
 | 08 | **amirhossin1395** | GitHub profile README |
 | 09 | **AstroPersona** | Astronomy / AI / Web |
-| 10 | **BugProfile** | Profile customization |
-| 11 | **DeepSeek-V3** | AI / DeepSeek project |
+| 10 | **BugProfile** | 🍴 Forked repository • Profile customization |
+| 11 | **DeepSeek-V3** | 🍴 Forked repository • AI / DeepSeek |
 | 12 | **Fozool-Sanj** | Web / Entertainment |
 | 13 | **Galaxy_Calculator** | Calculator / Web |
 | 14 | **HackSim_AHM** | Cybersecurity simulation |
 | 15 | **ahm_customization_plugin** | Customization plugin |
-| 16 | **pocketpal-ai** | AI / Open-source software |
+| 16 | **pocketpal-ai** | 🍴 Forked repository • AI / Open-source software |
 | 17 | **Programming-joke-by-ahm** | Programming / Fun |
 | 18 | **SuperTranslator-** | Translation |
-| 19 | **test-quickdraw** | Experimental project |
 | 20 | **WoE** | Games / Entertainment |
 
 ### 🔗 Browse All Public Repositories
@@ -382,13 +380,13 @@ A multilingual translation project designed to make text translation easier.
 | 07 | **AILFR-AHM** | هوش مصنوعی / رباتیک |
 | 08 | **amirhossin1395** | README پروفایل GitHub |
 | 09 | **AstroPersona** | نجوم / هوش مصنوعی / وب |
-| 10 | **BugProfile** | شخصی‌سازی پروفایل |
-| 11 | **DeepSeek-V3** | هوش مصنوعی / DeepSeek |
+| 10 | **BugProfile** | 🍴 مخزن Fork شده • شخصی‌سازی پروفایل |
+| 11 | **DeepSeek-V3** | 🍴 مخزن Fork شده • هوش مصنوعی / DeepSeek |
 | 12 | **Fozool-Sanj** | وب / سرگرمی |
 | 13 | **Galaxy_Calculator** | ماشین‌حساب / وب |
 | 14 | **HackSim_AHM** | شبیه‌سازی امنیت سایبری |
 | 15 | **ahm_customization_plugin** | افزونه شخصی‌سازی |
-| 16 | **pocketpal-ai** | هوش مصنوعی / نرم‌افزار متن‌باز |
+| 16 | **pocketpal-ai** | 🍴 مخزن Fork شده • هوش مصنوعی / نرم‌افزار متن‌باز |
 | 17 | **Programming-joke-by-ahm** | برنامه‌نویسی / سرگرمی |
 | 18 | **SuperTranslator-** | ترجمه |
 | 20 | **WoE** | بازی / سرگرمی |
