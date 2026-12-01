@@ -2,10 +2,15 @@
 
 # 🚀 Amirhossein Haji Moradkhani
 
-### Python Developer • Bot Builder • Tech Enthusiast
+### Python Developer • Bot Builder • Web Developer • AI & Tech Enthusiast
 
-[![GitHub followers](https://img.shields.io/github/followers/amirhossin1395?style=for-the-badge&logo=github&color=10b981)](https://github.com/amirhossin1395)
-[![Profile Views](https://komarev.com/ghpvc/?username=amirhossin1395&style=for-the-badge&color=10b981)](https://github.com/amirhossin1395)
+<p>
+  <a href="https://github.com/amirhossin1395"><img src="https://img.shields.io/badge/GitHub-amirhossin1395-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://hajimoradkhani95.onrender.com"><img src="https://img.shields.io/badge/Website-Personal%20Website-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white"></a>
+  <a href="https://eitaa.com/Thedigitalworld"><img src="https://img.shields.io/badge/Eitaa-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-7c3aed?style=for-the-badge"></a>
+</p>
+
+![Profile Views](https://komarev.com/ghpvc/?username=amirhossin1395&style=for-the-badge&color=0ea5e9)
 
 </div>
 
@@ -13,14 +18,21 @@
 
 ## 👋 About Me
 
-Hi! I'm **Amirhossein**, a passionate **Python developer** and **bot creator** from Iran 🇮🇷.
+Hi! I'm **Amirhossein Haji Moradkhani**, a Python-focused developer and project builder from Iran 🇮🇷.
 
-I love building things that make life easier and more fun — from web apps to open-source tools. My journey started with Python, and now I'm exploring the endless possibilities of **AI, automation, and the cosmos**. 🌌
+I enjoy turning ideas into real projects — from **web applications and automation tools** to **messenger bots, AI experiments, games and developer utilities**.
 
-- 🔭 Currently working on: **web projects**
-- 🌱 Learning: **Flask, AI Integration, WebSockets**
-- 💬 Ask me about: **Python, HTML/CSS/JS**
-- ⚡ Fun fact: I'm fascinated by **space, hacking (ethically!), and Minecraft**
+I'm especially interested in **Python, AI, APIs, web development, ethical security, gaming and space technology**. 🌌
+
+### ⚡ What I Do
+
+- 🐍 Build projects with **Python**
+- 🤖 Develop **messenger bots and automation**
+- 🌐 Create responsive **web applications**
+- 🧠 Explore **AI integration and machine learning**
+- 🔌 Work with **APIs and real-time systems**
+- 🎮 Build gaming-related tools and projects
+- 🛡️ Learn and experiment with **ethical cybersecurity**
 
 ---
 
@@ -29,121 +41,133 @@ I love building things that make life easier and more fun — from web apps to o
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Bale API](https://img.shields.io/badge/Bale%20API-API-2563EB?style=for-the-badge)
 
 </div>
+
+---
+
+## 🤖 Messenger Bots
+
+### 🔵 Bale Bots
+
+| Project | Description | Technology |
+|---|---|---|
+| 🤖 **AHM Roblox Codes** | Database bot for Roblox codes with search and notification features | Python • Bale API |
+| 🎮 **AHM Gamer Dict** | Gaming terminology dictionary with 300+ terms and interactive features | Python • Bale API |
+| 🌤️ **AHM Weather** | Weather bot supporting cities and Persian/English usage | Python • Bale API |
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
-
 ### 🕵️ Fozool Sanj
-A fun and quirky web app that "scans" your face and gives you a random **"curiosity percentage"** from 1 to 100 with hilarious rankings!
+A fun web application that gives users a humorous **curiosity percentage** with a galaxy-inspired interface.
 
-**Tech:** HTML • CSS • JavaScript
+**Tech:** HTML • CSS • JavaScript  
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/Fozool-Sanj)
 
-[![Repo](https://img.shields.io/badge/View_Repo-10b981?style=flat-square&logo=github)](https://github.com/amirhossin1395/Fozool-Sanj)
+### 🎮 WOE — World of Entertainment
+A multiplayer entertainment platform featuring games such as **XO, Rock-Paper-Scissors, Snake & Ladder, UNO, Truth or Dare**, plus personality tests.
 
-</td>
-<td width="50%">
-
-### 🎮 WOE - World of Entertainment
-An online multiplayer gaming platform with real-time games like **XO, Rock-Paper-Scissors, Snake & Ladder, UNO, Truth or Dare**, plus 8 personality tests!
-
-**Tech:** Python • Flask • Socket.IO • JavaScript
-
-[![Repo](https://img.shields.io/badge/View_Repo-10b981?style=flat-square&logo=github)](https://github.com/amirhossin1395/WOE)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
+**Tech:** Python • Flask • Socket.IO • JavaScript  
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/WOE)
 
 ### 🧮 Galaxy Calculator
-The best calculator in the galaxy! Professional calculator with **scientific mode, unit converter, 3 languages, and smart history**.
+A professional online calculator with **scientific mode, unit conversion, multiple languages and smart history**.
 
-**Tech:** HTML • CSS • JavaScript
-
-[![Repo](https://img.shields.io/badge/View_Repo-10b981?style=flat-square&logo=github)](https://github.com/amirhossin1395/Galaxy_Calculator)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
+**Tech:** HTML • CSS • JavaScript  
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/Galaxy_Calculator)
 
 ### 💬 AHM Local Messenger
-A next-gen **LAN messenger** with chat, voice/video calls, and encryption — **no internet required!**
+A local-network messenger designed for communication without requiring the public internet, with chat and real-time communication features.
 
-**Tech:** Python • WebRTC
-
-[![Repo](https://img.shields.io/badge/View_Repo-10b981?style=flat-square&logo=github)](https://github.com/amirhossin1395/AHM_Local_Messenger)
-
-</td>
-<td width="50%">
+**Tech:** Python • WebRTC  
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AHM_Local_Messenger)
 
 ### 📦 AHM QR Code Generator
-An online tool for creating **custom QR codes** with logos and unique designs.
+A web tool for creating customized QR codes with logos and personalized designs.
 
-**Tech:** HTML • CSS • JavaScript
+**Tech:** HTML • CSS • JavaScript  
+[![View Repository](https://img.shields.io/badge/View%20Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AHM_QR_Code_Generator)
 
-[![Repo](https://img.shields.io/badge/View_Repo-10b981?style=flat-square&logo=github)](https://github.com/amirhossin1395/AHM_QR_Code_Generator)
+### 🌌 ahm-space.js
+A JavaScript project inspired by space and interactive visual experiences.
 
-</td>
-</tr>
-</table>
+**Tech:** JavaScript • HTML • CSS  
+[![View Repository](https://img.shields.io/badge/View Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/ahm-space.js)
+
+### 🪐 AstroPersona
+A multilingual web application for personality analysis based on astronomical data.
+
+**Tech:** JavaScript • HTML • CSS • AI  
+[![View Repository](https://img.shields.io/badge/View Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AstroPersona)
+
+### 🧠 AILFR-AHM
+An AI project based on PyTorch for line-following robotics and intelligent navigation experiments.
+
+**Tech:** Python • PyTorch • AI  
+[![View Repository](https://img.shields.io/badge/View Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/AILFR-AHM)
+
+### 🌐 Super Translator
+A multilingual translation project designed to make text and website translation easier.
+
+**Tech:** Python • Web • Translation APIs  
+[![View Repository](https://img.shields.io/badge/View Repository-111827?style=for-the-badge&logo=github)](https://github.com/amirhossin1395/SuperTranslator-)
 
 ---
 
-## 📊 GitHub Stats
+## 🧩 Other Projects
+
+- 🐛 **BugProfile** — profile customization project for Rubika
+- 💻 **Programming Joke by AHM** — programming jokes and experiments
+- 💬 **AHM Local Messenger** — local communication platform
+- 🔢 **Galaxy Calculator** — scientific calculator and unit converter
+- 📱 **AHM QR Code Generator** — customizable QR creation
+- 🌌 **ahm-space.js** — space-themed JavaScript project
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amirhossin1395&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=10b981)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirhossin1395&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=10b981)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=amirhossin1395&theme=radical&hide_border=true&background=0d1117&ring=10b981&fire=10b981)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amirhossin1395&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirhossin1395&layout=compact&theme=transparent&hide_border=true)
 
 </div>
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Certificates
 
-<div align="center">
-
-| 🏅 Honor | 📅 Year |
-|:---|:---:|
-| **SASMO 2025** — Honorable Mention (Singapore & Asian Schools Math Olympiad) | 2025 |
-| **AI Certification** — CodeBot | 2025 |
-| **Python Certification** — CodeUp | 2025 |
-| **Product Design Certification** — Starter | 2025 |
-| **Ethical Hacking & Security Certification** — Starter | 2025 |
-
-</div>
+| Achievement | Details |
+|---|---|
+| 🥇 **SASMO 2025** | Honorable Mention — Singapore & Asian Schools Math Olympiad |
+| 🤖 **AI Certificate** | CodeBot |
+| 🐍 **Python Certificate** | CodeUp |
+| 🎨 **Product Design Certificate** | Starter |
+| 🛡️ **Ethical Hacking & Security Certificate** | Starter |
 
 ---
 
 ## 🎯 Interests
 
-<div align="center">
-
-![DeepSeek](https://img.shields.io/badge/DeepSeek-AI-4D6BFE?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-Code-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-Structure-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Logic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Render](https://img.shields.io/badge/Render-Deploy-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-
-</div>
+🌌 Space & Astronomy  
+🤖 Artificial Intelligence  
+🐍 Python Development  
+🎮 Minecraft & Gaming  
+🛡️ Ethical Cybersecurity  
+🌐 Web Development  
+⚙️ Automation & APIs
 
 ---
 
@@ -151,9 +175,11 @@ An online tool for creating **custom QR codes** with logos and unique designs.
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-hajimoradkhani95.onrender.com-10b981?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hajimoradkhani95.onrender.com)
-[![Eitaa](https://img.shields.io/badge/Eitaa-دنیای_دیجیتال-ef4444?style=for-the-badge)](https://eitaa.com/Thedigitalworld)
-[![Email](https://img.shields.io/badge/Email-amirhosseinhajimoradkhani@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amirhosseinhajimoradkhani@gmail.com)
+[![Personal Website](https://img.shields.io/badge/Personal%20Website-Visit-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hajimoradkhani95.onrender.com)
+
+[![Eitaa](https://img.shields.io/badge/Eitaa-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-7c3aed?style=for-the-badge)](https://eitaa.com/Thedigitalworld)
+
+[![Email](https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amirhosseinhajimoradkhani@gmail.com)
 
 </div>
 
@@ -161,78 +187,76 @@ An online tool for creating **custom QR codes** with logos and unique designs.
 
 <div align="center">
 
-### 🌟 If you like my work, give a ⭐ to my repos!
+### ⭐ If you find my projects useful, consider giving them a star!
 
-**Made with ❤️ and ☕ in Iran 🇮🇷**
+**Build • Learn • Experiment • Create 🚀**
 
 </div>
 
 ---
----
-
-<div dir="rtl" align="right">
 
 # 🇮🇷 نسخه فارسی
 
+<div dir="rtl">
+
 ## 👋 درباره من
 
-سلام! من **امیرحسین** هستم، یه **برنامه‌نویس پایتون** و **سازنده ربات** از ایران 🇮🇷.
+سلام! من **امیرحسین حاجی مرادخانی** هستم؛ برنامه‌نویس و سازنده پروژه‌های نرم‌افزاری با تمرکز ویژه روی **Python**.
 
-عاشق ساختن چیزهایی‌ام که زندگی رو راحت‌تر و باحال‌تر می‌کنن — از وب‌اپ‌ها تا ابزارهای اوپن‌سورس. مسیرم با پایتون شروع شد و حالا دارم دنیای بی‌پایان **هوش مصنوعی، اتوماسیون و کهکشان** رو کشف می‌کنم. 🌌
+به ساخت پروژه‌های واقعی علاقه دارم؛ از **وب‌سایت و ابزارهای کاربردی** گرفته تا **ربات‌های پیام‌رسان، پروژه‌های هوش مصنوعی، اتوماسیون و پروژه‌های مرتبط با بازی**.
 
-- 🔭 الان روی: **پروژه‌های وب** کار می‌کنم
-- 🌱 در حال یادگیری: **Flask، ادغام هوش مصنوعی، WebSockets**
-- 💬 از من بپرس درباره: **پایتون، HTML/CSS/JS**
-- ⚡ یه نکته باحال: من عاشق **فضا، هک اخلاقی و ماینکرفت** هستم
+### ⚡ زمینه‌های فعالیت
 
----
+- 🐍 برنامه‌نویسی Python
+- 🤖 ساخت ربات و اتوماسیون
+- 🌐 طراحی و توسعه وب
+- 🧠 هوش مصنوعی و یادگیری ماشین
+- 🔌 کار با APIها
+- 🎮 پروژه‌های مرتبط با گیم
+- 🛡️ امنیت و هک اخلاقی
 
-## 🛠️ مهارت‌ها
+## 🤖 ربات‌های بله
 
-پایتون • Flask • HTML • CSS • JavaScript • Git • Render • DeepSeek
-
----
+- **AHM Roblox Codes** — دیتابیس کدهای روبلاکس
+- **AHM Gamer Dict** — دیکشنری اصطلاحات گیمینگ با بیش از ۳۰۰ اصطلاح
+- **AHM Weather** — ربات هواشناسی
 
 ## 🚀 پروژه‌های شاخص
 
-- **🕵️ فضول سنج** — یه وب‌اپ باحال که درصد فضولی رو به شوخی نشون می‌ده
-- **🎮 WOE (دنیای سرگرمی)** — پلتفرم بازی آنلاین چندنفره با XO، سنگ کاغذ قیچی، مار و پله، اونو و ۸ تست شخصیت
-- **🧮 Galaxy Calculator** — بهترین ماشین‌حساب کهکشان با حالت علمی و ۳ زبان
-- **💬 AHM Local Messenger** — پیام‌رسان محلی بدون نیاز به اینترنت
-- **📦 AHM QR Code Generator** — ساخت QR Code سفارشی با لوگو
-
----
+- 🕵️ **Fozool Sanj** — وب‌اپ سرگرمی و فضول‌سنج
+- 🎮 **WOE** — پلتفرم بازی و سرگرمی چندنفره
+- 🧮 **Galaxy Calculator** — ماشین‌حساب حرفه‌ای
+- 💬 **AHM Local Messenger** — پیام‌رسان محلی
+- 📦 **AHM QR Code Generator** — ساخت QR Code سفارشی
+- 🌌 **ahm-space.js** — پروژه جاوااسکریپتی با موضوع فضا
+- 🪐 **AstroPersona** — تحلیل شخصیت بر پایه داده‌های نجومی
+- 🧠 **AILFR-AHM** — پروژه هوش مصنوعی با PyTorch
+- 🌐 **Super Translator** — پروژه ترجمه چندزبانه
 
 ## 🏆 افتخارات
 
-- **SASMO 2025** — تقدیرنامه المپیاد ریاضی سنگاپور و مدارس آسیا
-- **مدرک هوش مصنوعی** — CodeBot
-- **مدرک پایتون** — CodeUp
-- **مدرک طراحی محصول** — استارتر
-- **مدرک هک و امنیت** — استارتر
-
----
+- 🥇 **SASMO 2025** — Honorable Mention
+- 🤖 گواهی هوش مصنوعی — CodeBot
+- 🐍 گواهی برنامه‌نویسی Python — CodeUp
+- 🎨 گواهی طراحی محصول — Starter
+- 🛡️ گواهی هک و امنیت — Starter
 
 ## 🎯 علاقه‌مندی‌ها
 
-دیپ‌سیک • پایتون • CSS • HTML • جاوااسکریپت • Render
+🌌 فضا و نجوم • 🤖 هوش مصنوعی • 🐍 پایتون • 🎮 گیم • 🛡️ امنیت اخلاقی • 🌐 وب • ⚙️ اتوماسیون
 
----
+## 📫 ارتباط
 
-## 📫 ارتباط با من
+🌐 [وب‌سایت شخصی](https://hajimoradkhani95.onrender.com)  
+📢 [کانال ایتا — دنیای دیجیتال](https://eitaa.com/Thedigitalworld)  
+📧 [ایمیل](mailto:amirhosseinhajimoradkhani@gmail.com)
 
-- 🌐 [سایت شخصی](https://hajimoradkhani95.onrender.com)
-- 📢 [کانال ایتا](https://eitaa.com/Thedigitalworld)
-- 📧 [ایمیل](mailto:amirhosseinhajimoradkhani@gmail.com)
-
----
+</div>
 
 <div align="center">
 
-### 🌟 اگه از کارم خوشت اومد، به ریپازیتوری‌هام یه ⭐ بده!
+### 🚀 Build • Learn • Experiment • Create
 
-**ساخته‌شده با ❤️ و ☕ در ایران 🇮🇷**
-
-</div>
+**ساخته‌شده با ❤️ برای ساختن ایده‌های واقعی**
 
 </div>
