@@ -27,16 +27,11 @@ My interests include **Python development, web technologies, bots and automation
 - **Backend & APIs:** Flask, REST APIs, integrations
 - **AI & Data:** exploring machine learning and PyTorch
 - **Tools:** Git, GitHub, automation
-- **Exploring:** C++, game-engine architecture, interactive software
+- **Exploring:** C++, interactive software
 
 > These are areas I work with or explore. Each project has its own technology and maturity level.
 
 ## 🚀 Featured Projects
-
-### 🎮 AHM Game Engine
-An independent, long-term game-engine project. The goal is to develop a dedicated engine and editor for creating 2D and 3D games and interactive experiences. It is under active development; planned capabilities are being built incrementally.
-
-[**Explore AHM Game Engine →**](https://github.com/amirhossin1395/ahm-game-engine)
 
 ### 🧩 AHMDev
 A developer-focused project and collection of practical software experiments.
@@ -113,11 +108,6 @@ I also experiment with messenger bots and small utilities, including gaming dict
 > این فهرست حوزه‌هایی را نشان می‌دهد که با آن‌ها کار می‌کنم یا در حال یادگیری‌شان هستم؛ میزان تکمیل هر پروژه متفاوت است.
 
 ## 🚀 پروژه‌های شاخص
-
-### 🎮 AHM Game Engine
-پروژه‌ای مستقل و بلندمدت برای طراحی و توسعه یک موتور بازی اختصاصی. هدف آن فراهم‌کردن موتور و ویرایشگری برای ساخت بازی‌های دوبعدی، سه‌بعدی و تجربه‌های تعاملی است. پروژه در حال توسعه است و قابلیت‌های برنامه‌ریزی‌شده به‌تدریج پیاده‌سازی می‌شوند.
-
-[**مشاهده مخزن AHM Game Engine ←**](https://github.com/amirhossin1395/ahm-game-engine)
 
 ### 🧩 AHMDev
 پروژه‌ای توسعه‌دهنده‌محور و مجموعه‌ای از آزمایش‌ها و ابزارهای نرم‌افزاری کاربردی.
