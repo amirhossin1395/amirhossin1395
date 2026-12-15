@@ -81,7 +81,7 @@ I also experiment with messenger bots and small utilities, including gaming dict
 
 - Building and improving real software projects
 - Learning programming fundamentals and software architecture
-- Exploring game development and the AHM Game Engine
+- Exploring game development
 - Creating useful web tools, bots, and integrations
 - Learning about astronomy, science, and ethical cybersecurity
 
@@ -153,7 +153,7 @@ I also experiment with messenger bots and small utilities, including gaming dict
 
 - ساخت و بهبود پروژه‌های نرم‌افزاری واقعی
 - یادگیری اصول برنامه‌نویسی و معماری نرم‌افزار
-- بررسی توسعه بازی و پیشبرد AHM Game Engine
+- بررسی حوزه توسعه بازی
 - ساخت ابزارهای وب، ربات‌ها و اتصال سرویس‌ها
 - یادگیری نجوم، علوم و امنیت سایبری اخلاقی
 
